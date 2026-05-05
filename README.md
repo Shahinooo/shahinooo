@@ -20,6 +20,7 @@ Currently preparing for Summer 2026 internships by building practical projects i
 Languages:
 - Python
 - C++
+- SQL
 
 Tools:
 - Git
