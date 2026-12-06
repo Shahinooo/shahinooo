@@ -1,79 +1,23 @@
-# Hi, I'm Abdullah Shahin
+Hi, I'm Abdullah Shahin
 
-Computer Engineering sophomore at the American University of Sharjah with a strong interest in Artificial Intelligence, Machine Learning, and Software Engineering.
+Computer Engineering student at the American University of Sharjah (expected 2028). I'm interested in efficient deep learning: making neural networks cheaper and faster to run without giving up accuracy.
 
-Currently preparing for Summer 2026 internships by building practical projects in AI, data structures, and systems programming.
+I'm looking for Summer 2027 internships in machine learning, efficient AI and software engineering.
 
----
+Currently
+Undergraduate research with Dr. Ihab Amer on quality–latency tradeoffs in neural inference: is extra compute better spent on deeper layers or on higher numerical precision? Right now I'm evaluating precision-only early stopping on ResNet-50 in PyTorch.
+Projects
+Project	What it is	Stack
+Qaren (co-founder, private repo)	Mobile app comparing live offers across UAE food-delivery platforms. I designed the database and built a tested comparison engine.	TypeScript, Expo, Supabase, PostgreSQL
+Simon Says Showdown	1v1 Simon Says game: a Java controller talking wirelessly to an Arduino sensor station over XBee.	Java, Arduino, C++
+Arcade ERP	Odoo module for running an arcade: game cards, sessions, balances and billing.	Odoo 19, Python, PostgreSQL
+CS50AI projects	My solutions to Harvard's CS50AI course problems: search, logic, probability, optimization, ML and neural networks.	Python
+Tools I use
 
-## Current Focus
+Languages: Python, C++, C, Java, TypeScript, SQL
+ML: PyTorch, NumPy, pandas, scikit-learn
+Dev: Git, PostgreSQL, Supabase, Expo, Odoo, Arduino, Claude Code
 
-- Completing a Deep Learning bootcamp using PyTorch
-- Building machine learning and AI projects
-- Strengthening data structures and algorithms
-- Developing real-world engineering skills
+Contact
 
----
-
-## Technical Skills
-
-Languages:
-- Python
-- C++
-- SQL
-
-Tools:
-- Git
-- GitHub
-- VS Code
-
-AI / Machine Learning:
-- PyTorch
-- Scikit-learn
-- NumPy
-- Pandas
-- NLTK
-
-Concepts:
-- Search Algorithms
-- Machine Learning
-- Reinforcement Learning
-- Neural Networks
-- Data Structures and Algorithms
-
----
-
-## Featured Projects
-
-### CS50AI Projects
-
-Collection of artificial intelligence projects covering search, knowledge representation, probability, optimization, machine learning, and neural networks.
-
-Repository:
-
-cs50ai-projects
-
-Key topics:
-
-- Minimax algorithm
-- Constraint satisfaction
-- Bayesian inference
-- Reinforcement learning
-- Natural language processing
-- Convolutional neural networks
-
----
-
-## Education
-
-American University of Sharjah  
-Bachelor of Science in Computer Engineering  
-Expected Graduation: Spring 2028  
-
----
-
-## Goals
-
-- Secure a Summer 2026 internship in software engineering, AI, or machine learning
-- Build production-level technical projects
-- Continue developing strong problem-solving skills
+LinkedIn · abdullahshahin.54@gmail.com
